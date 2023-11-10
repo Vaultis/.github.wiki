@@ -1,10 +1,8 @@
 # Meeting Minutes: Weekly Update Meeting
 
-Date: November 9th, 2023
-
-Time: 7PM
-
-Location: Google Meet
+Date: November 9th, 2023 <br>
+Time: 7PM <br>
+Location: Google Meet <br>
 
 ## Attendees:
 - Loic Kandikandi
