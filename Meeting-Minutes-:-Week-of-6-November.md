@@ -17,7 +17,7 @@ Location: Google Meetings
   - Create input form for expenses and mortgage info (In Progress 🟡)
 
 ### 2. Current Sprint Progress:
-**Nicolas Thivierge**
+**Nicolas**
 
 - Input form is in progressing; should have something presentable in the next couple of days.
 - Taking longer to get used to tech stack.
