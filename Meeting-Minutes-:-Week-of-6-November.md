@@ -57,5 +57,9 @@ $ where:
   - _T_ = Total property taxes
 - monthly interest $I = \frac{P \cdot i}{12}$
 
+**Assumptions**
+- Maintenance cost = 1% of purchase price
+- Interest rate = 5% of purchase price
+
 ### 5. Issues and Concerns
 None.
