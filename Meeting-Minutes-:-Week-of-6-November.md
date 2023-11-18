@@ -1,8 +1,8 @@
 # Meeting Minutes: Weekly Update Meeting
 
-Date: November 9th, 2023 <br>
-Time: 7PM <br>
-Location: Google Meet <br>
+Date: November 10th, 2023 <br>
+Time: 12:30PM <br>
+Location: MS Teams <br>
 
 ## Attendees:
 - Loic Kandikandi
@@ -35,5 +35,27 @@ Location: Google Meet <br>
 - Primary: Implement affordability algorithm
 - Secondary: Create mortgage payment visualization.
 
-### 4. Issues and Concerns
+### 4. Affordability Brainstorm
+
+**Data**
+- House Price
+- Interest Rate
+- Down payment
+- Start Date
+- Yearly Property Tax
+- Mortgage length
+- Monthly Salary
+- Monthly Expenses
+
+**Results**
+- End Date = Start Date + Mortgage Length - 1 month
+- [Monthly payment (with interest)](https://www.investopedia.com/terms/f/fixed-rate_mortgage.asp#:~:text=A%20fixed%2Drate%20mortgage%20is,to%20prefer%20fixed%2Drate%20mortgages.) $M = \frac{P \cdot i \cdot (1 + i)^n}{(1 + i)^n - 1} + \frac{T}{n}
+$ where:
+  - _P_ = Principal loan amount (the amount that you borrow)
+  - _i_ = Monthly interest rate
+  - _n_ = Number of months required to repay the loan
+  - _T_ = Total property taxes
+- monthly interest $I = \frac{P \cdot i}{12}$
+
+### 5. Issues and Concerns
 None.
